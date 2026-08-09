@@ -1,0 +1,9 @@
+[project]
+name = "linkaudit"
+version = "0.1.0"
+description = "Report broken and absolute symlinks below a directory root."
+authors = [{ name = "Manon Lefebvre" }]
+requires-python = ">=3.10"
+
+[project.scripts]
+linkaudit = "linkaudit:main"
